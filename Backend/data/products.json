@@ -1,0 +1,122 @@
+[
+    {
+      "name": "vivo v29",
+      "price": "29000",
+      "description": "Vivo v29 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "4.5",
+      "images": [
+        {
+          "image": "images/vivov29.jpg"
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "9"
+    },
+    {
+      "name": "OPPO F21s Pro 5G",
+      "price": "15000",
+      "description": "OPPO F21s Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "4.5",
+      "images": [
+        {
+          "image": "images/oppof21.jpg"
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "5"
+    },
+    {
+      "name": "vivo v27",
+      "price": "24000",
+      "description": "Vivo v27 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "5",
+      "images": [
+        {
+          "image": "images/vivov27.jpg"
+          
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "4"
+      
+    },
+    {
+      "name": "vivo t4 5g",
+      "price": "20000",
+      "description": "Vivo T4 Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "3",
+      "images": [
+        {
+          "image": "images/vivov29.jpg"
+          
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "6"
+    
+    },
+    {
+      "name": "samsung s21",
+      "price": "55000",
+      "description": "Samsung S21 Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "2",
+      "images": [
+        {
+          "image": "images/vivov29.jpg"
+        
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "9"
+    },
+    {
+      "name": "vivo s1",
+      "price": "10000",
+      "description": "Vivo S1 Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "4",
+      "images": [
+        {
+          "image": "images/vivov29.jpg"
+          
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "9"
+    },
+    {
+      "name": "samsung s21 pro",
+      "price": "65000",
+      "description": "Samsung S21 Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "2",
+      "images": [
+        {
+          "image": "images/samsungs21.jpg"
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "9",
+      "_id": "68bc3694846ed909946e85ba",
+      "__v": 0
+    },
+    {
+      "name": "vivo s1 pro",
+      "price": "20000",
+      "description": "Vivo S1 Pro 5G is a powerful device with a RAM extension feature, that offers brilliant operational speed to users.",
+      "ratings": "4",
+      "images": [
+        {
+          "image": "images/vivos1.jpg"
+        }
+      ],
+      "category": "Mobile Phones",
+      "seller": "E MOBILES",
+      "stock": "9"
+    }
+  ]

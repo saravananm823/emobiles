@@ -10,7 +10,7 @@ const Productdetails = () => {
     fetch(`http://localhost:8000/api/s1/products/${id}`)
       .then((res) => res.json())
       .then((data) => {
-        // ✅ backend லிருந்து வரும் object சரியாக எடுக்க
+        // API returns { success, productid }
         const item = data.productid || data.product || data;
         setProduct(item);
         console.log("Fetched Product:", item);
@@ -34,15 +34,18 @@ const Productdetails = () => {
       <div className="row">
         {/* Left Side: Image */}
         <div className="col-md-6 text-center">
-          {product.images && product.images.length > 0 && (
-            <img
-              // ✅ absolute URL க்கு மாற்றம்
-              src={`http://localhost:8000/${product.images[0].image}`}
-              alt={product.name}
-              className="img-fluid rounded"
-              style={{ maxHeight: "400px", objectFit: "contain" }}
-            />
-          )}
+{product.images && product.images.length > 0 ? (
+  <img
+    src={`/${product.images[0].image}`}
+    alt={product.name}
+    className="img-fluid rounded"
+    style={{ maxHeight: "400px", objectFit: "contain" }}
+  />
+) : (
+  <p>No image available</p>
+)}
+
+          
         </div>
 
         {/* Right Side: Details */}
